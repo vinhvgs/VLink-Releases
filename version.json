@@ -1,11 +1,10 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/vinhvgs/VLink-Releases/releases/download/v1.1.1/VLink-v1.1.1.apk",
-  "sha256": "1b0c0a477c28602fa236cd8b20c3deef300ad88a87a6435e6affd486a744b4a6",
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/vinhvgs/VLink-Releases/releases/download/v1.1.2/VLink-v1.1.2.apk",
+  "sha256": "a896a5b4568df94e2a470316acb4df8d311abee337f8237ee2089a6d947e6304",
   "notes": [
-    "Ẩn hoàn toàn địa chỉ máy chủ đồng bộ khỏi giao diện ứng dụng.",
-    "Cải thiện hiển thị mục chọn tỉ lệ khung hình trên nền tối.",
-    "Cập nhật đè giữ nguyên 100% danh sách IPTV, kênh yêu thích và cài đặt."
+    "Fix lỗi phần Menu trượt và tiêu đề bị ăn vào thanh trạng thái / camera trước trên Android 15+.",
+    "Tối ưu vùng an toàn camera trước (DisplayCutout) cho cả màn hình chính và trình phát video."
   ]
 }
