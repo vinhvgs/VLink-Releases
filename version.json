@@ -1,0 +1,12 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/vinhvgs/VLink-Releases/releases/download/v1.1.0/VLink-v1.1.0.apk",
+  "sha256": "093d0fd8e6be3f284367616f1434799668e4de0d00cc3642f68f2736c9b6bd3a",
+  "notes": [
+    "Ra mắt VLink v1.1.0 — hỗ trợ điện thoại, máy tính bảng và Android TV / TV Box.",
+    "Đồng bộ đám mây mã 6 ký tự + QR qua Cloudflare Workers + D1.",
+    "Hỗ trợ M3U/M3U8, TVHeadend, EPG XMLTV, tìm kiếm giọng nói, PiP và ClearKey DRM.",
+    "Tích hợp tự động cập nhật OTA có kiểm tra chữ ký SHA-256."
+  ]
+}
