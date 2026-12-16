@@ -1,12 +1,12 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "installerUrl": "https://github.com/vinhvgs/VLink-Releases/releases/download/pc-v1.0.0/VLink-Setup-v1.0.0.exe",
-  "sha256": "907a260f7a010909dfabab71a84e09f46fdcd912073ccf139f87e6861d74f13b",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "installerUrl": "https://github.com/vinhvgs/VLink-Releases/releases/download/pc-v1.0.1/VLink-Setup-v1.0.1.exe",
+  "sha256": "d9dca1f5c5048bf044790c709273abb41436496440c522b52a1d265e2f636bc4",
   "notes": [
-    "Ra mắt VLink PC v1.0.0 cho Windows x64 — lõi phát libmpv GPU D3D11VA mượt nhẹ.",
+    "Căn chỉnh sắc nét toàn bộ nút điều khiển trình phát và màn hình chào.",
+    "Lõi phát libmpv GPU D3D11VA mượt nhẹ, hỗ trợ M3U/M3U8, TVHeadend và EPG XMLTV.",
     "Đồng bộ đám mây mã 6 ký tự + QR dùng chung với VLink Android & Android TV Box.",
-    "Hỗ trợ M3U/M3U8, TVHeadend, EPG XMLTV, Mini-Player ghim nổi (Ctrl+P) và phím tắt PC.",
-    "Tích hợp tự động cập nhật OTA ngầm xác thực SHA-256."
+    "Chế độ Mini-Player ghim nổi góc màn hình (Ctrl+P) và tự cập nhật OTA ngầm."
   ]
 }
