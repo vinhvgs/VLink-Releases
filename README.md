@@ -1,6 +1,7 @@
 # VLink Releases
 
-Official APK releases and OTA update manifest for **VLink** (IPTV & TVHeadend Player for Android Mobile & Android TV).
+Official release packages and OTA update manifests for **VLink** (IPTV & TVHeadend Player for Android Mobile, Android TV & Windows PC).
 
-- Latest manifest: [ersion.json](version.json)
-- Cloud Sync portal: https://vlink.vinhmkt.net
+- **Android / Android TV OTA Manifest:** [ersion.json](version.json)
+- **Windows PC (x64) OTA Manifest:** [ersion-pc.json](version-pc.json)
+- **Downloads:** [GitHub Releases](https://github.com/vinhvgs/VLink-Releases/releases)
