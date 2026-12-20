@@ -1,12 +1,14 @@
 {
-  "versionCode": 5,
-  "versionName": "2.0.0",
-  "apkUrl": "https://github.com/vinhvgs/VLink-Releases/releases/download/v2.0.0/VLink-v2.0.0.apk",
-  "sha256": "3574c65286f5a676c45aa93a67c1cf07c3f3eeaec2619d2c14394e6006b73400",
+  "versionCode": 6,
+  "versionName": "3.0.0",
+  "apkUrl": "https://github.com/vinhvgs/VLink-Releases/releases/download/v3.0.0/VLink-v3.0.0.apk",
+  "sha256": "b555a18416efdc0138736f5927b802c04e21d08d04644dd4e0a07857c6a8b12d",
   "notes": [
-    "Nâng cấp All-in-One: Xem Phim & Nghe Nhạc trong máy, USB TV Box và Link lẻ.",
-    "Quét 1 mã QR để stream & tua tức thì kho Phim 4K / Nhạc từ VLink PC qua Wi-Fi.",
-    "Thanh tua thời gian, tốc độ phát 0.5x–2.0x, phụ đề .SRT rời và nhớ vị trí xem dở.",
-    "Hỗ trợ nghe nhạc tắt màn hình & điều khiển qua màn hình khóa / Bluetooth."
+    "Kim VU đôi L/R (Peak dBFS & CLIP LED), chuyển đổi Kim VU / Đĩa nhạc / Lời nhạc đồng bộ .lrc.",
+    "Đường truyền âm thanh 3 chặng & Soi phổ FFT Fake-FLAC phát hiện nhạc nén nâng chuẩn.",
+    "Equalizer 5 dải (6 preset), hẹn giờ ngủ (15/30/45/60p/Hết bài) & Nghe nền cho mọi video.",
+    "Hỗ trợ TikTok / Facebook, Android Auto & giao diện 2 cột trên Z Fold 4 / Tablet.",
+    "Kết nối Telegram (Bot Token & kênh công khai), Google Drive/Dropbox/OneDrive, Navidrome, Jellyfin, WebDAV.",
+    "Tích hợp VLink AI DJ (offline + Gemini/9Router + quy tắc sau 22h) & Phòng nghe chung 2–8 máy."
   ]
 }

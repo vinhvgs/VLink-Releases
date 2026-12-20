@@ -1,12 +1,14 @@
 {
-  "versionCode": 3,
-  "versionName": "2.0.0",
-  "installerUrl": "https://github.com/vinhvgs/VLink-Releases/releases/download/pc-v2.0.0/VLink-Setup-v2.0.0.exe",
-  "sha256": "e16d910fc11254172f162544b58fbbe834085758ea82ec3081157d0ee202676d",
+  "versionCode": 4,
+  "versionName": "3.0.0",
+  "installerUrl": "https://github.com/vinhvgs/VLink-Releases/releases/download/pc-v3.0.0/VLink-PC-Setup-v3.0.0.exe",
+  "sha256": "576b76eb2caa88dfb311519956564e36c7ee517240ae2362c4ec136d304621df",
   "notes": [
-    "Nâng cấp All-in-One: Xem Phim 4K & Nghe Nhạc Lossless (giao diện sóng nhạc Now Playing).",
-    "Stream toàn bộ kho Phim & Nhạc trên PC sang Điện thoại / TV Box qua Wi-Fi bằng 1 mã QR.",
-    "Kéo-thả File/Thư mục, menu Open with VLink, thanh tua, tốc độ 0.5x–2.0x, phụ đề .SRT và chụp ảnh.",
-    "Tự nhớ vị trí xem dở (Resume) và tự qua bài / lặp bài / phát ngẫu nhiên."
+    "Kim VU đôi L/R (Peak dBFS & CLIP LED), chuyển đổi Kim VU / Sóng phổ / Lời nhạc đồng bộ .lrc.",
+    "Đường truyền âm thanh 3 chặng & Soi phổ FFT Fake-FLAC phát hiện nhạc nén nâng chuẩn.",
+    "WASAPI Exclusive (Bit-Perfect) + Equalizer 5 dải (6 preset) & hẹn giờ ngủ (15/30/45/60p/Hết bài).",
+    "Phát sạch TikTok / Facebook / YouTube / SoundCloud qua yt-dlp.",
+    "Kết nối Telegram (Bot Token & kênh công khai), Drive/Dropbox/OneDrive, Navidrome, Jellyfin, WebDAV & SMB UNC.",
+    "Tích hợp VLink AI DJ (offline + Gemini/9Router + quy tắc sau 22h) & Phòng nghe chung 2–8 máy (tự phát LAN)."
   ]
 }
